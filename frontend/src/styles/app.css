@@ -1,0 +1,121 @@
+/* TaskFlow Styles (Section 4 palette) */
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #f9fafb;
+  color: #111827;
+  font-size: 14px;
+}
+
+.tf-sidebar {
+  width: 240px;
+  background: #1e3a8a;
+  color: #fff;
+  position: fixed;
+  inset: 0 auto 0 0;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 0;
+}
+
+.tf-nav-link {
+  display: block;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  padding: 12px 24px;
+  margin: 2px 12px;
+  border-radius: 6px;
+}
+.tf-nav-link.active,
+.tf-nav-link:hover {
+  background: #2c4fc7;
+  color: #fff;
+}
+
+.tf-main {
+  margin-left: 240px;
+}
+
+.tf-topbar {
+  height: 64px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 32px;
+}
+
+.tf-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.tf-btn {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 20px;
+}
+.tf-btn:hover {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+/* Priority & status pills */
+.tf-pill {
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.pill-high { color: #dc2626; background: #fee2e2; }
+.pill-medium, .pill-pending, .pill-todo { color: #d97706; background: #fef3c7; }
+.pill-low, .pill-inprogress { color: #2563eb; background: #dbeafe; }
+.pill-done { color: #16a34a; background: #dcfce7; }
+.pill-review { color: #7c3aed; background: #ede9fe; }
+
+/* Task cards */
+.tf-task-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid #2563eb;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+.bar-high { border-left-color: #dc2626; }
+.bar-medium { border-left-color: #d97706; }
+.bar-low { border-left-color: #2563eb; }
+
+/* Progress bar */
+.tf-track {
+  width: 100px;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+.tf-fill {
+  height: 100%;
+  background: #2563eb;
+}
+
+/* Tabs */
+.tf-tab {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 14px;
+  color: #6b7280;
+}
+.tf-tab.active {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+  font-weight: 600;
+}
+
+@media (max-width: 991px) {
+  .tf-sidebar { display: none; }
+  .tf-main { margin-left: 0; }
+}

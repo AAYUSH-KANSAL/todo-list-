@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Design Homepage UI",
+    "description": "Create wireframes and UI for the homepage",
+    "priority": "High",
+    "detailedStatus": "In Progress",
+    "simpleStatus": "Done",
+    "dueDate": "2024-04-22T00:00:00.000Z",
+    "progress": 75
+  },
+  {
+    "name": "API Integration",
+    "description": "Integrate backend APIs with frontend",
+    "priority": "Medium",
+    "detailedStatus": "To Do",
+    "simpleStatus": "Pending",
+    "dueDate": "2024-04-25T00:00:00.000Z",
+    "progress": 40
+  },
+  {
+    "name": "Fix Dashboard Bugs",
+    "description": "Resolve issues reported in dashboard",
+    "priority": "High",
+    "detailedStatus": "To Do",
+    "simpleStatus": "Pending",
+    "dueDate": "2024-04-27T00:00:00.000Z",
+    "progress": 60
+  },
+  {
+    "name": "Write Unit Tests",
+    "description": "Add unit tests for components",
+    "priority": "Low",
+    "detailedStatus": "In Progress",
+    "simpleStatus": "Done",
+    "dueDate": "2024-04-21T00:00:00.000Z",
+    "progress": 30
+  },
+  {
+    "name": "Update Documentation",
+    "description": "Update project documentation",
+    "priority": "Low",
+    "detailedStatus": "To Do",
+    "simpleStatus": "Pending",
+    "dueDate": "2024-04-30T00:00:00.000Z",
+    "progress": 20
+  },
+  {
+    "name": "Setup MongoDB Atlas",
+    "description": "Configure cloud database cluster and env keys",
+    "priority": "High",
+    "detailedStatus": "Done",
+    "simpleStatus": "Done",
+    "dueDate": "2024-04-18T00:00:00.000Z",
+    "progress": 100
+  },
+  {
+    "name": "Build Sidebar Layout",
+    "description": "Implement fixed navigation sidebar with active link",
+    "priority": "Medium",
+    "detailedStatus": "Done",
+    "simpleStatus": "Done",
+    "dueDate": "2024-04-19T00:00:00.000Z",
+    "progress": 100
+  },
+  {
+    "name": "Create Task Filters",
+    "description": "Add priority and status filter dropdowns",
+    "priority": "Medium",
+    "detailedStatus": "In Progress",
+    "simpleStatus": "Done",
+    "dueDate": "2024-04-24T00:00:00.000Z",
+    "progress": 80
+  },
+  {
+    "name": "Review REST Endpoints",
+    "description": "Test GET, POST, PUT, PATCH, DELETE routes",
+    "priority": "High",
+    "detailedStatus": "Review",
+    "simpleStatus": "Done",
+    "dueDate": "2024-04-26T00:00:00.000Z",
+    "progress": 90
+  },
+  {
+    "name": "Polish Status Pills",
+    "description": "Match priority and status badge colors to style guide",
+    "priority": "Low",
+    "detailedStatus": "Review",
+    "simpleStatus": "Done",
+    "dueDate": "2024-04-28T00:00:00.000Z",
+    "progress": 95
+  },
+  {
+    "name": "Add Pagination Controls",
+    "description": "Display 5 tasks per page with Previous and Next",
+    "priority": "Medium",
+    "detailedStatus": "In Progress",
+    "simpleStatus": "Done",
+    "dueDate": "2024-04-23T00:00:00.000Z",
+    "progress": 70
+  },
+  {
+    "name": "Final QA Walkthrough",
+    "description": "Verify end-to-end flows before submission",
+    "priority": "High",
+    "detailedStatus": "To Do",
+    "simpleStatus": "Pending",
+    "dueDate": "2024-05-01T00:00:00.000Z",
+    "progress": 10
+  }
+]
